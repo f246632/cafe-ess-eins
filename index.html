@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cafe Ess Eins - Your cozy corner in Berlin Schöneberg. Excellent coffee, wide tea selection, and delicious homemade food. Perfect for breakfast, lunch, or laptop work.">
+    <meta name="keywords" content="Cafe Berlin, Schöneberg, Coffee, Tea, Breakfast, Laptop-friendly, Homemade Food, Kolonnenstraße">
+    <meta name="author" content="Cafe Ess Eins">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cafe Ess Eins - Cozy Cafe in Berlin Schöneberg">
+    <meta property="og:description" content="Excellent coffee, wide tea selection, and delicious homemade food in the heart of Schöneberg.">
+    <meta property="og:url" content="https://f246632.github.io/362_Cafe-Ess-Eins">
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Cafe",
+      "name": "Cafe Ess Eins",
+      "image": "images/optimized/hero-1.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kolonnenstraße 56",
+        "addressLocality": "Berlin",
+        "postalCode": "10827",
+        "addressCountry": "DE"
+      },
+      "telephone": "+493078891794",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:30",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday"],
+          "opens": "10:00",
+          "closes": "20:00"
+        }
+      ],
+      "priceRange": "€€",
+      "servesCuisine": "Cafe, Breakfast, Homemade Food",
+      "acceptsReservations": "False"
+    }
+    </script>
+
+    <title>Cafe Ess Eins - Your Cozy Corner in Berlin Schöneberg</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/icons/favicon.ico">
+
+    <!-- Preload critical assets -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="images/optimized/hero-1.jpg" as="image">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home">Cafe Ess Eins</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">Über Uns</a></li>
+                <li><a href="#menu" class="nav-link">Speisekarte</a></li>
+                <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                <li><a href="#reviews" class="nav-link">Bewertungen</a></li>
+                <li><a href="#location" class="nav-link">Standort</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Cafe Ess Eins</h1>
+            <p class="hero-subtitle animate-fade-in-delay">Your Cozy Corner in Berlin Schöneberg</p>
+            <div class="hero-buttons animate-fade-in-delay-2">
+                <a href="#menu" class="btn btn-primary">Speisekarte</a>
+                <a href="#location" class="btn btn-secondary">Besuchen Sie Uns</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Über Uns</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">Willkommen in Ihrem gemütlichen Café im Herzen von Schöneberg!</p>
+                    <p>Cafe Ess Eins ist mehr als nur ein Café – es ist Ihr zweites Wohnzimmer in Berlin. Seit Jahren bieten wir unseren Gästen exzellenten Kaffee, eine große Auswahl an Teesorten und hausgemachte Speisen in entspannter Atmosphäre.</p>
+                    <p>Ob Sie ein ruhiges Frühstück genießen, produktiv an Ihrem Laptop arbeiten oder sich mit Freunden treffen möchten – bei uns sind Sie herzlich willkommen. Nur wenige Schritte von der S-Bahn Julius-Leber-Brücke entfernt, sind wir Ihr perfekter Ort für eine Pause im Berliner Alltag.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-grid">
+                        <div class="feature-item">
+                            <div class="feature-icon">☕</div>
+                            <h3>Guter Kaffee</h3>
+                            <p>Exzellenter Kaffee aus hochwertigen Bohnen</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🍵</div>
+                            <h3>Große Teeauswahl</h3>
+                            <p>Vielfältige Auswahl an Teesorten</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🥐</div>
+                            <h3>Frühstück</h3>
+                            <p>Leckeres Frühstück den ganzen Tag</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">💻</div>
+                            <h3>Laptop-Friendly</h3>
+                            <p>Perfekt zum Arbeiten mit WiFi</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🏠</div>
+                            <h3>Hausgemachtes</h3>
+                            <p>Täglich frisch zubereitete Speisen</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🤗</div>
+                            <h3>Gemütliche Atmosphäre</h3>
+                            <p>Entspannte und einladende Umgebung</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Unsere Speisekarte</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Genießen Sie unsere Auswahl an Getränken und hausgemachten Speisen</p>
+            </div>
+
+            <div class="menu-categories">
+                <!-- Coffee & Espresso -->
+                <div class="menu-category">
+                    <h3 class="category-title">☕ Kaffee & Espresso</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Espresso</h4>
+                                <span class="item-price">2.50€</span>
+                            </div>
+                            <p class="item-description">Kräftiger italienischer Espresso</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Cappuccino</h4>
+                                <span class="item-price">3.50€</span>
+                            </div>
+                            <p class="item-description">Klassischer italienischer Cappuccino</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Latte Macchiato</h4>
+                                <span class="item-price">3.80€</span>
+                            </div>
+                            <p class="item-description">Cremiger Latte Macchiato</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Flat White</h4>
+                                <span class="item-price">3.80€</span>
+                            </div>
+                            <p class="item-description">Sanfter Flat White</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tea -->
+                <div class="menu-category">
+                    <h3 class="category-title">🍵 Tee</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Schwarztee</h4>
+                                <span class="item-price">3.00€</span>
+                            </div>
+                            <p class="item-description">Auswahl an Schwarztees</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Grüner Tee</h4>
+                                <span class="item-price">3.00€</span>
+                            </div>
+                            <p class="item-description">Verschiedene Grünteesorten</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Kräutertee</h4>
+                                <span class="item-price">3.00€</span>
+                            </div>
+                            <p class="item-description">Vielfalt an Kräutertees</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Früchtetee</h4>
+                                <span class="item-price">3.00€</span>
+                            </div>
+                            <p class="item-description">Fruchtige Teemischungen</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breakfast -->
+                <div class="menu-category">
+                    <h3 class="category-title">🥐 Frühstück</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Kleines Frühstück</h4>
+                                <span class="item-price">6.50€</span>
+                            </div>
+                            <p class="item-description">Brot, Butter, Marmelade, Käse</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Großes Frühstück</h4>
+                                <span class="item-price">9.50€</span>
+                            </div>
+                            <p class="item-description">Brot, Butter, Marmelade, Käse, Aufschnitt, Ei</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Veganes Frühstück</h4>
+                                <span class="item-price">8.50€</span>
+                            </div>
+                            <p class="item-description">Veganer Frühstücksteller</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Müsli</h4>
+                                <span class="item-price">5.50€</span>
+                            </div>
+                            <p class="item-description">Hausgemachtes Granola mit Joghurt</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Homemade -->
+                <div class="menu-category">
+                    <h3 class="category-title">🍽️ Hausgemachtes</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Tagessuppe</h4>
+                                <span class="item-price">5.50€</span>
+                            </div>
+                            <p class="item-description">Suppe des Tages</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Quiche</h4>
+                                <span class="item-price">6.50€</span>
+                            </div>
+                            <p class="item-description">Hausgemachte Quiche</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Sandwich</h4>
+                                <span class="item-price">5.50€</span>
+                            </div>
+                            <p class="item-description">Frische Sandwiches</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Salat</h4>
+                                <span class="item-price">7.50€</span>
+                            </div>
+                            <p class="item-description">Frischer Salat der Saison</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cakes & Desserts -->
+                <div class="menu-category">
+                    <h3 class="category-title">🍰 Kuchen & Desserts</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Kuchen des Tages</h4>
+                                <span class="item-price">3.50€</span>
+                            </div>
+                            <p class="item-description">Täglich hausgemachter Kuchen</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Brownie</h4>
+                                <span class="item-price">3.80€</span>
+                            </div>
+                            <p class="item-description">Schokoladen-Brownie</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4 class="item-name">Käsekuchen</h4>
+                                <span class="item-price">3.80€</span>
+                            </div>
+                            <p class="item-description">Cremiger Käsekuchen</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="menu-note">* Preise sind Richtwerte. Bitte kontaktieren Sie uns für die aktuelle Speisekarte.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galerie</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Entdecken Sie die Atmosphäre unseres Cafés</p>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <!-- Gallery images will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section reviews-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Was Unsere Gäste Sagen</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="rating-summary">
+                <div class="rating-score">
+                    <span class="score">4.6</span>
+                    <div class="stars">★★★★★</div>
+                    <p class="rating-text">Basierend auf 100+ Bewertungen</p>
+                </div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-author">
+                            <div class="author-avatar">TR</div>
+                            <div class="author-info">
+                                <h4>TripAdvisor Reviewer</h4>
+                                <div class="review-stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <span class="review-source">TripAdvisor</span>
+                    </div>
+                    <p class="review-text">"Wonderful cafe just steps from the Julius-Leber Bruecke S bahn. Great atmosphere and serves a variety of homemade food all day long."</p>
+                    <span class="review-date">2025</span>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-author">
+                            <div class="author-avatar">GU</div>
+                            <div class="author-info">
+                                <h4>Google User</h4>
+                                <div class="review-stars">★★★★★</div>
+                            </div>
+                        </div>
+                        <span class="review-source">Google</span>
+                    </div>
+                    <p class="review-text">"Terrific service and reasonable prices. The coffee is excellent and the homemade food is delicious. Perfect spot for working on your laptop."</p>
+                    <span class="review-date">2025</span>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-author">
+                            <div class="author-avatar">BL</div>
+                            <div class="author-info">
+                                <h4>Berlin Local</h4>
+                                <div class="review-stars">★★★★☆</div>
+                            </div>
+                        </div>
+                        <span class="review-source">Google</span>
+                    </div>
+                    <p class="review-text">"Große Auswahl an Teesorten und guter Kaffee. Das Frühstück ist sehr empfehlenswert. Gemütliche Atmosphäre zum Arbeiten."</p>
+                    <span class="review-date">2025</span>
+                </div>
+            </div>
+
+            <div class="review-links">
+                <a href="https://www.tripadvisor.com/Restaurant_Review-g187323-d17399483-Reviews-Cafe_Ess_Eins-Berlin.html" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Mehr Bewertungen auf TripAdvisor</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Cafe%20Ess%20Eins&query_place_id=ChIJeeEAbD9QqEcRj_PNBZEynCo" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">Google Reviews</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="section location-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Standort & Öffnungszeiten</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-group">
+                        <h3>📍 Adresse</h3>
+                        <p>Kolonnenstraße 56<br>10827 Berlin<br>Deutschland</p>
+                    </div>
+
+                    <div class="info-group">
+                        <h3>📞 Kontakt</h3>
+                        <p>Telefon: <a href="tel:+493078891794">+49 30 789 917 94</a></p>
+                    </div>
+
+                    <div class="info-group">
+                        <h3>🕒 Öffnungszeiten</h3>
+                        <table class="hours-table">
+                            <tr>
+                                <td>Montag - Freitag</td>
+                                <td>08:30 - 20:00</td>
+                            </tr>
+                            <tr>
+                                <td>Samstag - Sonntag</td>
+                                <td>10:00 - 20:00</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <div class="info-group">
+                        <h3>🚇 Anfahrt</h3>
+                        <p>S-Bahn: Julius-Leber-Brücke (35m entfernt)</p>
+                        <p class="transport-note">Nur wenige Schritte von der Station entfernt</p>
+                    </div>
+                </div>
+
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2429.123!2d13.3697!3d52.4867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a850df017ee179%3A0x2a9c3291051cf38f!2sCafe%20Ess%20Eins!5e0!3m2!1sde!2sde!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Cafe Ess Eins Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kontaktieren Sie Uns</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Wir freuen uns auf Ihre Nachricht</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info-side">
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h4>Telefon</h4>
+                            <a href="tel:+493078891794">+49 30 789 917 94</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <a href="mailto:info@cafe-ess-eins.de">info@cafe-ess-eins.de</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Adresse</h4>
+                            <p>Kolonnenstraße 56<br>10827 Berlin</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Folgen Sie Uns</h4>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/cafe.eins.berlin" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="https://www.tripadvisor.com/Restaurant_Review-g187323-d17399483-Reviews-Cafe_Ess_Eins-Berlin.html" target="_blank" rel="noopener noreferrer" aria-label="TripAdvisor">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm0 18c-4.411 0-8-3.589-8-8s3.589-8 8-8 8 3.589 8 8-3.589 8-8 8z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Telefon</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Nachricht *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Nachricht Senden</button>
+
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Cafe Ess Eins</h4>
+                    <p>Ihr gemütliches Café in Berlin Schöneberg</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Schnelllinks</h4>
+                    <ul>
+                        <li><a href="#about">Über Uns</a></li>
+                        <li><a href="#menu">Speisekarte</a></li>
+                        <li><a href="#gallery">Galerie</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>Kolonnenstraße 56<br>10827 Berlin</p>
+                    <p><a href="tel:+493078891794">+49 30 789 917 94</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Öffnungszeiten</h4>
+                    <p>Mo-Fr: 08:30 - 20:00</p>
+                    <p>Sa-So: 10:00 - 20:00</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cafe Ess Eins. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+        ↑
+    </button>
+
+    <!-- Gallery Modal -->
+    <div id="galleryModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage" alt="Gallery image">
+        <div class="modal-caption" id="modalCaption"></div>
+        <button class="modal-nav modal-prev" aria-label="Previous image">‹</button>
+        <button class="modal-nav modal-next" aria-label="Next image">›</button>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>

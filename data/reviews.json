@@ -1,0 +1,41 @@
+{
+  "cafe_name": "Cafe Ess Eins",
+  "google_rating": "4.6/5",
+  "total_reviews": "100+",
+  "sources": {
+    "google": "4.6/5",
+    "tripadvisor": "4.5/5"
+  },
+  "reviews": [
+    {
+      "author": "TripAdvisor Reviewer",
+      "rating": 5,
+      "text": "Wonderful cafe just steps from the Julius-Leber Bruecke S bahn. Great atmosphere and serves a variety of homemade food all day long.",
+      "date": "2025",
+      "source": "TripAdvisor"
+    },
+    {
+      "author": "Google User",
+      "rating": 5,
+      "text": "Terrific service and reasonable prices. The coffee is excellent and the homemade food is delicious. Perfect spot for working on your laptop.",
+      "date": "2025",
+      "source": "Google"
+    },
+    {
+      "author": "Berlin Local",
+      "rating": 4,
+      "text": "Große Auswahl an Teesorten und guter Kaffee. Das Frühstück ist sehr empfehlenswert. Gemütliche Atmosphäre zum Arbeiten.",
+      "date": "2025",
+      "source": "Google"
+    }
+  ],
+  "highlights": [
+    "Great coffee",
+    "Homemade food",
+    "Laptop-friendly",
+    "Excellent tea selection",
+    "Good breakfast",
+    "Reasonable prices",
+    "Terrific service"
+  ]
+}

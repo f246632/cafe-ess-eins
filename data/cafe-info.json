@@ -1,0 +1,48 @@
+{
+  "name": "Cafe Ess Eins",
+  "tagline": "Your Cozy Corner in Berlin Schöneberg",
+  "description": "A welcoming neighborhood cafe in the heart of Schöneberg, offering excellent coffee, a wide selection of teas, and delicious homemade food throughout the day. Perfect for breakfast, lunch, or working on your laptop in a comfortable atmosphere.",
+  "address": {
+    "street": "Kolonnenstraße 56",
+    "city": "Berlin",
+    "postal": "10827",
+    "country": "Deutschland"
+  },
+  "contact": {
+    "phone": "+49 30 78891794",
+    "phone_display": "+49 30 789 917 94",
+    "email": "info@cafe-ess-eins.de"
+  },
+  "hours": {
+    "monday": "08:30 - 20:00",
+    "tuesday": "08:30 - 20:00",
+    "wednesday": "08:30 - 20:00",
+    "thursday": "08:30 - 20:00",
+    "friday": "08:30 - 20:00",
+    "saturday": "10:00 - 20:00",
+    "sunday": "10:00 - 20:00"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/cafe.eins.berlin",
+    "instagram": "",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187323-d17399483-Reviews-Cafe_Ess_Eins-Berlin.html"
+  },
+  "features": [
+    "Große Auswahl an Teesorten",
+    "Guter Kaffee",
+    "Frühstück",
+    "Allein speisen",
+    "Geeignet zum Arbeiten am Laptop",
+    "Homemade Food",
+    "Free WiFi",
+    "Cozy Atmosphere"
+  ],
+  "transport": {
+    "sbahn": "S-Bahn Julius-Leber-Brücke (35m)",
+    "nearby": "Just steps from Julius-Leber Bruecke station"
+  },
+  "coordinates": {
+    "lat": 52.4867,
+    "lng": 13.3697
+  }
+}

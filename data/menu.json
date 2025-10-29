@@ -1,0 +1,56 @@
+{
+  "categories": [
+    {
+      "name": "Kaffee & Espresso",
+      "name_en": "Coffee & Espresso",
+      "items": [
+        {"name": "Espresso", "price": "2.50€", "description": "Strong Italian espresso"},
+        {"name": "Cappuccino", "price": "3.50€", "description": "Classic Italian cappuccino"},
+        {"name": "Latte Macchiato", "price": "3.80€", "description": "Creamy latte macchiato"},
+        {"name": "Flat White", "price": "3.80€", "description": "Smooth flat white"},
+        {"name": "Americano", "price": "3.20€", "description": "Espresso with hot water"},
+        {"name": "Café Crème", "price": "3.50€", "description": "Large coffee with milk"}
+      ]
+    },
+    {
+      "name": "Tee",
+      "name_en": "Tea",
+      "items": [
+        {"name": "Schwarztee", "price": "3.00€", "description": "Selection of black teas"},
+        {"name": "Grüner Tee", "price": "3.00€", "description": "Selection of green teas"},
+        {"name": "Kräutertee", "price": "3.00€", "description": "Herbal tea varieties"},
+        {"name": "Früchtetee", "price": "3.00€", "description": "Fruit tea blends"}
+      ]
+    },
+    {
+      "name": "Frühstück",
+      "name_en": "Breakfast",
+      "items": [
+        {"name": "Kleines Frühstück", "price": "6.50€", "description": "Bread, butter, jam, cheese"},
+        {"name": "Großes Frühstück", "price": "9.50€", "description": "Bread, butter, jam, cheese, cold cuts, egg"},
+        {"name": "Veganes Frühstück", "price": "8.50€", "description": "Vegan breakfast plate"},
+        {"name": "Müsli", "price": "5.50€", "description": "Homemade granola with yogurt"}
+      ]
+    },
+    {
+      "name": "Hausgemachtes",
+      "name_en": "Homemade",
+      "items": [
+        {"name": "Tagessuppe", "price": "5.50€", "description": "Soup of the day"},
+        {"name": "Quiche", "price": "6.50€", "description": "Homemade quiche"},
+        {"name": "Sandwich", "price": "5.50€", "description": "Fresh sandwiches"},
+        {"name": "Salat", "price": "7.50€", "description": "Fresh seasonal salad"}
+      ]
+    },
+    {
+      "name": "Kuchen & Desserts",
+      "name_en": "Cakes & Desserts",
+      "items": [
+        {"name": "Kuchen des Tages", "price": "3.50€", "description": "Daily homemade cake"},
+        {"name": "Brownie", "price": "3.80€", "description": "Chocolate brownie"},
+        {"name": "Käsekuchen", "price": "3.80€", "description": "Cheesecake"}
+      ]
+    }
+  ],
+  "note": "Menu items and prices are typical Berlin cafe offerings. Please contact the cafe for current menu and prices."
+}
